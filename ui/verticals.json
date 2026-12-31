@@ -1,0 +1,101 @@
+{
+  "hub": {
+    "name": "AaryaAI",
+    "main": "#5b4bd6",
+    "text": "#4c3fbd",
+    "bright": "#b6baff",
+    "mid": "#8384dc",
+    "tint": "#ebedfe",
+    "pic": "#e4e6ff",
+    "deep": "#2d2b5c",
+    "night": "#21223d"
+  },
+  "articles": {
+    "name": "Articles",
+    "main": "#b71971",
+    "text": "#9f005f",
+    "bright": "#f7a4c6",
+    "mid": "#cb6b95",
+    "tint": "#fee7f0",
+    "pic": "#fddfe9",
+    "deep": "#521d36",
+    "night": "#381a27"
+  },
+  "usecases": {
+    "name": "Use cases",
+    "main": "#067976",
+    "text": "#046663",
+    "bright": "#63d7d2",
+    "mid": "#0ca4a0",
+    "tint": "#d5f6f4",
+    "pic": "#cef0ee",
+    "deep": "#003b3a",
+    "night": "#002c2b"
+  },
+  "labs": {
+    "name": "Labs",
+    "main": "#047e39",
+    "text": "#026a2e",
+    "bright": "#8fd49d",
+    "mid": "#4ca563",
+    "tint": "#dff6e2",
+    "pic": "#d8efdb",
+    "deep": "#043e19",
+    "night": "#112c18"
+  },
+  "exams": {
+    "name": "Exams",
+    "main": "#a54b00",
+    "text": "#8c3f00",
+    "bright": "#f8ad83",
+    "mid": "#cd753f",
+    "tint": "#feeadf",
+    "pic": "#fde2d3",
+    "deep": "#542300",
+    "night": "#381d0d"
+  },
+  "roleprep": {
+    "name": "Role Prep",
+    "main": "#9832ae",
+    "text": "#832298",
+    "bright": "#dfabeb",
+    "mid": "#b273c0",
+    "tint": "#f9e7fe",
+    "pic": "#f3e1f7",
+    "deep": "#45224d",
+    "night": "#301d34"
+  },
+  "compass": {
+    "name": "Compass",
+    "main": "#036bb9",
+    "text": "#005a9d",
+    "bright": "#8fc6ff",
+    "mid": "#4a94db",
+    "tint": "#e3f0fe",
+    "pic": "#d7eafe",
+    "deep": "#05345c",
+    "night": "#10273d"
+  },
+  "spark": {
+    "name": "Spark",
+    "main": "#856302",
+    "text": "#705301",
+    "bright": "#e0bc6e",
+    "mid": "#b3880f",
+    "tint": "#f9edd5",
+    "pic": "#f3e7cd",
+    "deep": "#422f00",
+    "night": "#302304"
+  },
+  "deutsch": {
+    "name": "Deutsch SkillUp",
+    "main": "#c21725",
+    "text": "#a70119",
+    "bright": "#fea69f",
+    "mid": "#d36c66",
+    "tint": "#fee9e7",
+    "pic": "#fee0dd",
+    "deep": "#561d1c",
+    "night": "#3a1b19"
+  }
+}

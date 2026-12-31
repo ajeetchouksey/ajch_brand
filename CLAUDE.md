@@ -78,3 +78,14 @@ copying the whole thing and letting it drift.
 - `docs/BRAND.md` — the actual spec: what's canonical, the extension
   mechanism, current per-vertical assignments, consumption instructions, and
   the "why a git dependency, not npm" rationale.
+
+## Shared UI (`ui/`)
+
+Since 0.2.0 the package also ships React components for landing pages
+(`ui/index.js`, `ui/ui.css`, `ui/art.js`, `ui/verticals.css`), first used by
+`ajch_platform`. Same rules as `tokens/`: hand-written, no build step, plain
+`.js` with `createElement` instead of JSX, types by hand in `ui/index.d.ts`.
+Keep every class prefixed `aa-` and every rule under `.aa-page`, so the
+stylesheet can't affect a consumer's existing pages. Drawings in `ui/art.js` are
+fixed SVG strings; never build them from props or content. See "Shared UI" in
+`docs/BRAND.md`. `tokens/` is unchanged and still what Spark and Compass import.

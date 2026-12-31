@@ -83,3 +83,53 @@ family with one maintainer. `github:owner/repo#ref` in `package.json` is
 zero-infrastructure and pins to a real commit like any other dependency.
 Revisit only if this package needs to be consumed by something outside
 the Aarya GitHub org.
+
+## Shared UI (`ui/`), added in 0.2.0
+
+`ui/` holds the first shared components: the landing-page set that
+`ajch_platform` uses for `/` and `/start/*`. It follows the current brand in
+`ajch_food_for_thoughts/brand/BRAND.md` (indigo `#5B4BD6`, the 6a mark), not the
+older violet tokens in `tokens/`, which Spark and Compass still import and which
+are unchanged.
+
+```css
+@import "@aaryaai/brand/ui/ui.css";
+```
+
+```jsx
+import { Page, Header, Hero, Section, Rows, Faq, Closing, Footer } from '@aaryaai/brand/ui';
+
+<Page vertical="labs">
+  <Header section="Labs" links={links} />
+  <Hero title="Build it tonight" lead="Four guided labs." actions={[{ label: 'Start', href: '/labs' }]} />
+  ...
+</Page>
+```
+
+- **One colour per vertical.** `vertical` is one of `hub`, `articles`,
+  `usecases`, `labs`, `exams`, `roleprep`, `compass`, `spark`, `deutsch`. Each
+  colour is brand indigo with only the hue turned (`ui/verticals.css`,
+  `ui/verticals.json`). `data-vertical` also works on any element inside a page.
+- **Gold means one thing:** a person decides, or a date matters.
+- **Nothing leaks.** Every class starts with `aa-` and every rule sits under
+  `.aa-page`, so importing `ui.css` changes no existing page.
+- **Light and dark** follow the visitor's system; `theme="light"` or `"dark"` on
+  `Page` fixes one.
+- **Fonts** are two variables on `.aa-page` (`--aa-font`, `--aa-display`). The
+  default is Instrument Sans; add it and IBM Plex Mono to the Google Fonts link.
+- **Links:** wrap the page in `<LinkProvider component={Link}>` (React Router's
+  `Link`) and in-site paths navigate without a reload.
+- **Whole pages from data:** `LandingPage` takes one object (hero, one detail
+  section, questions, closing) and renders the page.
+
+Components: `Page`, `Header`, `Brand`, `Hero`, `Feature`, `AgentRun`, `Check`,
+`Quiz`, `Strip`, `Section`, `Chooser`, `Tiles`, `Tile`, `QuoteTile`,
+`FlowLinks`, `PriceList`, `Rows`, `Faq`, `Family`, `Closing`, `Footer`,
+`Button`, `Art`, `Flow`, `VerticalIcon`, `LandingPage`. Types are in
+`ui/index.d.ts`.
+
+The files are plain JS and CSS with no build step, like `tokens/`. React is a
+peer dependency, needed only for `ui/`.
+
+Consumers that use `ui/` should pin a commit (`#<sha>`) instead of `#main`, so a
+change here reaches each site only when that site chooses to update.

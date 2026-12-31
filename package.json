@@ -1,11 +1,32 @@
 {
   "name": "@aaryaai/brand",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
-  "description": "Shared design tokens for the Aarya vertical family (ajch_platform, Spark, Compass, ...).",
+  "description": "Shared design tokens and UI components for the AaryaAI family (ajch_platform, Spark, Compass, ...).",
   "exports": {
-    "./tokens/*": "./tokens/*"
+    "./tokens/*": "./tokens/*",
+    "./ui": {
+      "types": "./ui/index.d.ts",
+      "default": "./ui/index.js"
+    },
+    "./ui/ui.css": "./ui/ui.css",
+    "./ui/verticals.json": "./ui/verticals.json"
   },
-  "files": ["tokens", "docs"]
+  "files": [
+    "tokens",
+    "ui",
+    "docs"
+  ],
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "sideEffects": [
+    "*.css"
+  ]
 }
