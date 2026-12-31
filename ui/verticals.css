@@ -1,0 +1,11 @@
+/* AaryaAI vertical colours. Generated from one rule: the lightness of brand indigo (#5b4bd6),
+   with only the hue turned. Put data-vertical on any element and everything inside follows. */
+.aa-page,[data-vertical="hub"] { --aa-main: #5b4bd6; --aa-text: #4c3fbd; --aa-bright: #b6baff; --aa-mid: #8384dc; --aa-tint: #ebedfe; --aa-pic: #e4e6ff; --aa-deep: #2d2b5c; --aa-night: #21223d; }
+[data-vertical="articles"] { --aa-main: #b71971; --aa-text: #9f005f; --aa-bright: #f7a4c6; --aa-mid: #cb6b95; --aa-tint: #fee7f0; --aa-pic: #fddfe9; --aa-deep: #521d36; --aa-night: #381a27; }
+[data-vertical="usecases"] { --aa-main: #067976; --aa-text: #046663; --aa-bright: #63d7d2; --aa-mid: #0ca4a0; --aa-tint: #d5f6f4; --aa-pic: #cef0ee; --aa-deep: #003b3a; --aa-night: #002c2b; }
+[data-vertical="labs"] { --aa-main: #047e39; --aa-text: #026a2e; --aa-bright: #8fd49d; --aa-mid: #4ca563; --aa-tint: #dff6e2; --aa-pic: #d8efdb; --aa-deep: #043e19; --aa-night: #112c18; }
+[data-vertical="exams"] { --aa-main: #a54b00; --aa-text: #8c3f00; --aa-bright: #f8ad83; --aa-mid: #cd753f; --aa-tint: #feeadf; --aa-pic: #fde2d3; --aa-deep: #542300; --aa-night: #381d0d; }
+[data-vertical="roleprep"] { --aa-main: #9832ae; --aa-text: #832298; --aa-bright: #dfabeb; --aa-mid: #b273c0; --aa-tint: #f9e7fe; --aa-pic: #f3e1f7; --aa-deep: #45224d; --aa-night: #301d34; }
+[data-vertical="compass"] { --aa-main: #036bb9; --aa-text: #005a9d; --aa-bright: #8fc6ff; --aa-mid: #4a94db; --aa-tint: #e3f0fe; --aa-pic: #d7eafe; --aa-deep: #05345c; --aa-night: #10273d; }
+[data-vertical="spark"] { --aa-main: #856302; --aa-text: #705301; --aa-bright: #e0bc6e; --aa-mid: #b3880f; --aa-tint: #f9edd5; --aa-pic: #f3e7cd; --aa-deep: #422f00; --aa-night: #302304; }
+[data-vertical="deutsch"] { --aa-main: #c21725; --aa-text: #a70119; --aa-bright: #fea69f; --aa-mid: #d36c66; --aa-tint: #fee9e7; --aa-pic: #fee0dd; --aa-deep: #561d1c; --aa-night: #3a1b19; }
