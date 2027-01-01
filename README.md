@@ -2,12 +2,12 @@
 
 Shared design tokens and UI components for the Aarya vertical family — [ajch_platform](https://github.com/ajeetchouksey/ajch_platform) (main platform), [Spark](https://github.com/ajeetchouksey/ajch_spark) (kids), and Compass (non-technical professionals), with more verticals expected.
 
-One brand, extended per vertical — not one brand forked per vertical.
-See [docs/BRAND.md](docs/BRAND.md) for what's canonical, what a vertical
-may extend, and how to consume this package.
+[docs/BRAND.md](docs/BRAND.md) is the brand rulebook: name, voice, logo, colour and type,
+and how to use this package.
 
 ## Contents
 
+- `tokens/`: the earlier look, kept for Spark, Compass and the finance manager
 - `tokens/colors.css` — the full primitive color palette + the 2-variable
   extension surface (`--aarya-accent`, `--aarya-accent-2`)
 - `tokens/typography.css` — the type family
@@ -15,4 +15,4 @@ may extend, and how to consume this package.
 - `tokens/tokens.js` — the same color values as plain JS, for inline
   styles / icon props that can't use `var()`
 - `ui/`: shared React components and their stylesheet, one colour per
-  vertical. See "Shared UI" in [docs/BRAND.md](docs/BRAND.md)
+  vertical. See "Using the shared UI" in [docs/BRAND.md](docs/BRAND.md)
